@@ -1,0 +1,31 @@
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+.vercel/
+*.tsbuildinfo
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Local application data
+.nutritrack-local-db.json
+
+# Duplicate project archive
+FamCareLvlUP.zip
+
+# Logs and operating-system files
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor metadata
+.idea/
+.vs/
+*.swp
+*.swo
