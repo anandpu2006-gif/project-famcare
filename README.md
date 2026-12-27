@@ -32,8 +32,8 @@ FamCare is a family-focused food intelligence and nutrition assistant. It helps 
 1. Clone the repository and enter its directory:
 
    ```sh
-   git clone https://github.com/<YOUR_GITHUB_USERNAME>/FamCare.git
-   cd FamCare
+   git clone https://github.com/anandpu2006-gif/project-famcare.git
+   cd project-famcare
    ```
 
 2. Install the locked dependencies:
